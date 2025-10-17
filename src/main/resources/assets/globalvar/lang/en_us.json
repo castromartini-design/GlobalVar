@@ -1,0 +1,13 @@
+{
+  "itemGroup.globalvar": "Example Mod Tab",
+  "block.globalvar.example_block": "Example Block",
+  "item.globalvar.example_item": "Example Item",
+
+  "globalvar.configuration.title": "GlobalVar Configs",
+  "globalvar.configuration.section.globalvar.common.toml": "GlobalVar Configs",
+  "globalvar.configuration.section.globalvar.common.toml.title": "GlobalVar Configs",
+  "globalvar.configuration.items": "Item List",
+  "globalvar.configuration.logDirtBlock": "Log Dirt Block",
+  "globalvar.configuration.magicNumberIntroduction": "Magic Number Text",
+  "globalvar.configuration.magicNumber": "Magic Number"
+}
